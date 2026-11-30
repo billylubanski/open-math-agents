@@ -1139,7 +1139,7 @@ namespace NoFiveFour
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_7_11_13_17 : valid ⟨7,11,13,17⟩ 3 20000 1 := by decide +kernel
+theorem checked_7_11_13_17 : valid ⟨7,11,13,17⟩ 3 5000 1 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1151,11 +1151,11 @@ theorem checked_7_11_17_23 : valid ⟨7,11,17,23⟩ 3 20000 1 := by decide +kern
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_7_11_19_23_29 : valid ⟨7,11,19,23⟩ 4 3000 0 := by decide +kernel
+theorem checked_7_11_19_23_29 : valid ⟨7,11,19,23⟩ 4 1500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_7_11_19_29 : valid ⟨7,11,19,29⟩ 3 20000 1 := by decide +kernel
+theorem checked_7_11_19_29 : valid ⟨7,11,19,29⟩ 3 10000 1 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1167,11 +1167,11 @@ theorem checked_7_11_29_31 : valid ⟨7,11,29,31⟩ 3 3000 0 := by decide +kerne
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_7_11_31 : valid ⟨7,11,31,37⟩ 2 20000 0 := by decide +kernel
+theorem checked_7_11_31 : valid ⟨7,11,31,37⟩ 2 10000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_7_13_17_19 : valid ⟨7,13,17,19⟩ 3 3000 0 := by decide +kernel
+theorem checked_7_13_17_19 : valid ⟨7,13,17,19⟩ 3 1500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1179,11 +1179,11 @@ theorem checked_7_13_19 : valid ⟨7,13,19,23⟩ 2 150000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_7_17_19_23 : valid ⟨7,17,19,23⟩ 3 150000 0 := by decide +kernel
+theorem checked_7_17_19_23 : valid ⟨7,17,19,23⟩ 3 37500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_7_17_23_29 : valid ⟨7,17,23,29⟩ 3 3000 0 := by decide +kernel
+theorem checked_7_17_23_29 : valid ⟨7,17,23,29⟩ 3 1500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1199,7 +1199,7 @@ theorem checked_7_19_29_31 : valid ⟨7,19,29,31⟩ 3 3000 0 := by decide +kerne
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_7_19_31 : valid ⟨7,19,31,37⟩ 2 150000 0 := by decide +kernel
+theorem checked_7_19_31 : valid ⟨7,19,31,37⟩ 2 37500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1215,11 +1215,11 @@ theorem checked_7_31 : valid ⟨7,31,37,41⟩ 1 20000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_13_17_19_23 : valid ⟨11,13,17,19⟩ 4 20000 0 := by decide +kernel
+theorem checked_11_13_17_19_23 : valid ⟨11,13,17,19⟩ 4 5000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_13_17_23_29 : valid ⟨11,13,17,23⟩ 4 3000 0 := by decide +kernel
+theorem checked_11_13_17_23_29 : valid ⟨11,13,17,23⟩ 4 1500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1235,7 +1235,7 @@ theorem checked_11_13_19_29_31 : valid ⟨11,13,19,29⟩ 4 3000 0 := by decide +
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_13_19_31_37 : valid ⟨11,13,19,31⟩ 4 3000 0 := by decide +kernel
+theorem checked_11_13_19_31_37 : valid ⟨11,13,19,31⟩ 4 1500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1251,7 +1251,7 @@ theorem checked_11_13_29_31 : valid ⟨11,13,29,31⟩ 3 3000 0 := by decide +ker
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_13_31_37 : valid ⟨11,13,31,37⟩ 3 3000 0 := by decide +kernel
+theorem checked_11_13_31_37 : valid ⟨11,13,31,37⟩ 3 1500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1263,27 +1263,27 @@ theorem checked_11_17_19_23_29 : valid ⟨11,17,19,23⟩ 4 150000 0 := by decide
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_19_29_31 : valid ⟨11,17,19,29⟩ 4 150000 0 := by decide +kernel
+theorem checked_11_17_19_29_31 : valid ⟨11,17,19,29⟩ 4 37500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_19_31_37 : valid ⟨11,17,19,31⟩ 4 20000 0 := by decide +kernel
+theorem checked_11_17_19_31_37 : valid ⟨11,17,19,31⟩ 4 5000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_19_37_41 : valid ⟨11,17,19,37⟩ 4 20000 0 := by decide +kernel
+theorem checked_11_17_19_37_41 : valid ⟨11,17,19,37⟩ 4 5000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_19_41_43 : valid ⟨11,17,19,41⟩ 4 150000 0 := by decide +kernel
+theorem checked_11_17_19_41_43 : valid ⟨11,17,19,41⟩ 4 75000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_19_43_47 : valid ⟨11,17,19,43⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_17_19_43_47 : valid ⟨11,17,19,43⟩ 4 5000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_19_47_53 : valid ⟨11,17,19,47⟩ 4 150000 0 := by decide +kernel
+theorem checked_11_17_19_47_53 : valid ⟨11,17,19,47⟩ 4 37500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1295,15 +1295,15 @@ theorem checked_11_17_19_59_61 : valid ⟨11,17,19,59⟩ 4 20000 0 := by decide 
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_19_61_67 : valid ⟨11,17,19,61⟩ 4 150000 0 := by decide +kernel
+theorem checked_11_17_19_61_67 : valid ⟨11,17,19,61⟩ 4 37500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_19_67_71 : valid ⟨11,17,19,67⟩ 4 20000 0 := by decide +kernel
+theorem checked_11_17_19_67_71 : valid ⟨11,17,19,67⟩ 4 10000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_19_71_73 : valid ⟨11,17,19,71⟩ 4 150000 0 := by decide +kernel
+theorem checked_11_17_19_71_73 : valid ⟨11,17,19,71⟩ 4 37500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1311,11 +1311,11 @@ theorem checked_11_17_19_73_79 : valid ⟨11,17,19,73⟩ 4 20000 0 := by decide 
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_19_79_83 : valid ⟨11,17,19,79⟩ 4 8000000 0 := by decide +kernel
+theorem checked_11_17_19_79_83 : valid ⟨11,17,19,79⟩ 4 2000000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_19_83_89 : valid ⟨11,17,19,83⟩ 4 150000 0 := by decide +kernel
+theorem checked_11_17_19_83_89 : valid ⟨11,17,19,83⟩ 4 37500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1323,7 +1323,7 @@ theorem checked_11_17_19_89_97 : valid ⟨11,17,19,89⟩ 4 20000 0 := by decide 
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_19_97_101 : valid ⟨11,17,19,97⟩ 4 150000 0 := by decide +kernel
+theorem checked_11_17_19_97_101 : valid ⟨11,17,19,97⟩ 4 37500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1347,7 +1347,7 @@ theorem checked_11_17_19_113_127 : valid ⟨11,17,19,113⟩ 4 20000 0 := by deci
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_19_127_131 : valid ⟨11,17,19,127⟩ 4 20000 0 := by decide +kernel
+theorem checked_11_17_19_127_131 : valid ⟨11,17,19,127⟩ 4 10000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1359,7 +1359,7 @@ theorem checked_11_17_19_137_139 : valid ⟨11,17,19,137⟩ 4 20000 0 := by deci
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_19_139_149 : valid ⟨11,17,19,139⟩ 4 150000 0 := by decide +kernel
+theorem checked_11_17_19_139_149 : valid ⟨11,17,19,139⟩ 4 37500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1367,11 +1367,11 @@ theorem checked_11_17_19_149_151 : valid ⟨11,17,19,149⟩ 4 20000 0 := by deci
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_19_151_157 : valid ⟨11,17,19,151⟩ 4 20000 0 := by decide +kernel
+theorem checked_11_17_19_151_157 : valid ⟨11,17,19,151⟩ 4 10000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_19_157_163 : valid ⟨11,17,19,157⟩ 4 150000 0 := by decide +kernel
+theorem checked_11_17_19_157_163 : valid ⟨11,17,19,157⟩ 4 37500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1399,7 +1399,7 @@ theorem checked_11_17_19_191_193 : valid ⟨11,17,19,191⟩ 4 20000 0 := by deci
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_19_193 : valid ⟨11,17,19,193⟩ 3 8000000 0 := by decide +kernel
+theorem checked_11_17_19_193 : valid ⟨11,17,19,193⟩ 3 4000000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1407,7 +1407,7 @@ theorem checked_11_17_23_29_31 : valid ⟨11,17,23,29⟩ 4 3000 0 := by decide +
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_23_31_37 : valid ⟨11,17,23,31⟩ 4 3000 0 := by decide +kernel
+theorem checked_11_17_23_31_37 : valid ⟨11,17,23,31⟩ 4 1500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1419,15 +1419,15 @@ theorem checked_11_17_23_41_43 : valid ⟨11,17,23,41⟩ 4 3000 0 := by decide +
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_23_43_47 : valid ⟨11,17,23,43⟩ 4 3000 2 := by decide +kernel
+theorem checked_11_17_23_43_47 : valid ⟨11,17,23,43⟩ 4 1500 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_23_47 : valid ⟨11,17,23,47⟩ 3 150000 0 := by decide +kernel
+theorem checked_11_17_23_47 : valid ⟨11,17,23,47⟩ 3 75000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_29_31_37 : valid ⟨11,17,29,31⟩ 4 3000 0 := by decide +kernel
+theorem checked_11_17_29_31_37 : valid ⟨11,17,29,31⟩ 4 1500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1435,11 +1435,11 @@ theorem checked_11_17_29_37_41 : valid ⟨11,17,29,37⟩ 4 3000 0 := by decide +
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_29_41 : valid ⟨11,17,29,41⟩ 3 8000000 0 := by decide +kernel
+theorem checked_11_17_29_41 : valid ⟨11,17,29,41⟩ 3 2000000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_31_37 : valid ⟨11,17,31,37⟩ 3 20000 0 := by decide +kernel
+theorem checked_11_17_31_37 : valid ⟨11,17,31,37⟩ 3 5000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1447,7 +1447,7 @@ theorem checked_11_17_37_41_43 : valid ⟨11,17,37,41⟩ 4 3000 0 := by decide +
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_37_43_47 : valid ⟨11,17,37,43⟩ 4 3000 2 := by decide +kernel
+theorem checked_11_17_37_43_47 : valid ⟨11,17,37,43⟩ 4 1500 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1455,15 +1455,15 @@ theorem checked_11_17_37_47_53 : valid ⟨11,17,37,47⟩ 4 3000 0 := by decide +
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_37_53 : valid ⟨11,17,37,53⟩ 3 150000 0 := by decide +kernel
+theorem checked_11_17_37_53 : valid ⟨11,17,37,53⟩ 3 75000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_41_43_47 : valid ⟨11,17,41,43⟩ 4 3000 2 := by decide +kernel
+theorem checked_11_17_41_43_47 : valid ⟨11,17,41,43⟩ 4 1500 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_41_47 : valid ⟨11,17,41,47⟩ 3 150000 0 := by decide +kernel
+theorem checked_11_17_41_47 : valid ⟨11,17,41,47⟩ 3 37500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1471,23 +1471,23 @@ theorem checked_11_17_43_47 : valid ⟨11,17,43,47⟩ 3 3000 0 := by decide +ker
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_47_53 : valid ⟨11,17,47,53⟩ 3 20000 0 := by decide +kernel
+theorem checked_11_17_47_53 : valid ⟨11,17,47,53⟩ 3 10000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_53_59 : valid ⟨11,17,53,59⟩ 3 20000 0 := by decide +kernel
+theorem checked_11_17_53_59 : valid ⟨11,17,53,59⟩ 3 10000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_59_61 : valid ⟨11,17,59,61⟩ 3 20000 0 := by decide +kernel
+theorem checked_11_17_59_61 : valid ⟨11,17,59,61⟩ 3 5000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_61_67 : valid ⟨11,17,61,67⟩ 3 20000 0 := by decide +kernel
+theorem checked_11_17_61_67 : valid ⟨11,17,61,67⟩ 3 5000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_67_71 : valid ⟨11,17,67,71⟩ 3 3000 0 := by decide +kernel
+theorem checked_11_17_67_71 : valid ⟨11,17,67,71⟩ 3 1500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1495,11 +1495,11 @@ theorem checked_11_17_71_73 : valid ⟨11,17,71,73⟩ 3 3000 0 := by decide +ker
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_17_73 : valid ⟨11,17,73,79⟩ 2 150000 0 := by decide +kernel
+theorem checked_11_17_73 : valid ⟨11,17,73,79⟩ 2 75000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_23_29_31 : valid ⟨11,19,23,29⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_19_23_29_31 : valid ⟨11,19,23,29⟩ 4 10000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1511,7 +1511,7 @@ theorem checked_11_19_23_37_41 : valid ⟨11,19,23,37⟩ 4 3000 2 := by decide +
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_23_41_43 : valid ⟨11,19,23,41⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_19_23_41_43 : valid ⟨11,19,23,41⟩ 4 10000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1519,35 +1519,35 @@ theorem checked_11_19_23_43_47 : valid ⟨11,19,23,43⟩ 4 3000 2 := by decide +
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_23_47_53 : valid ⟨11,19,23,47⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_19_23_47_53 : valid ⟨11,19,23,47⟩ 4 5000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_23_53_59 : valid ⟨11,19,23,53⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_19_23_53_59 : valid ⟨11,19,23,53⟩ 4 10000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_23_59_61 : valid ⟨11,19,23,59⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_19_23_59_61 : valid ⟨11,19,23,59⟩ 4 5000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_23_61_67 : valid ⟨11,19,23,61⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_19_23_61_67 : valid ⟨11,19,23,61⟩ 4 5000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_23_67_71 : valid ⟨11,19,23,67⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_19_23_67_71 : valid ⟨11,19,23,67⟩ 4 5000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_23_71_73 : valid ⟨11,19,23,71⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_19_23_71_73 : valid ⟨11,19,23,71⟩ 4 5000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_23_73_79 : valid ⟨11,19,23,73⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_19_23_73_79 : valid ⟨11,19,23,73⟩ 4 5000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_23_79 : valid ⟨11,19,23,79⟩ 3 1000000 2 := by decide +kernel
+theorem checked_11_19_23_79 : valid ⟨11,19,23,79⟩ 3 500000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1559,7 +1559,7 @@ theorem checked_11_19_29_37_41 : valid ⟨11,19,29,37⟩ 4 3000 2 := by decide +
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_29_41_43 : valid ⟨11,19,29,41⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_19_29_41_43 : valid ⟨11,19,29,41⟩ 4 5000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1567,27 +1567,27 @@ theorem checked_11_19_29_43_47 : valid ⟨11,19,29,43⟩ 4 3000 2 := by decide +
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_29_47_53 : valid ⟨11,19,29,47⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_19_29_47_53 : valid ⟨11,19,29,47⟩ 4 5000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_29_53_59 : valid ⟨11,19,29,53⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_19_29_53_59 : valid ⟨11,19,29,53⟩ 4 5000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_29_59_61 : valid ⟨11,19,29,59⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_19_29_59_61 : valid ⟨11,19,29,59⟩ 4 5000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_29_61_67 : valid ⟨11,19,29,61⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_19_29_61_67 : valid ⟨11,19,29,61⟩ 4 5000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_29_67_71 : valid ⟨11,19,29,67⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_19_29_67_71 : valid ⟨11,19,29,67⟩ 4 5000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_29_71 : valid ⟨11,19,29,71⟩ 3 1000000 2 := by decide +kernel
+theorem checked_11_19_29_71 : valid ⟨11,19,29,71⟩ 3 250000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1595,7 +1595,7 @@ theorem checked_11_19_31_37 : valid ⟨11,19,31,37⟩ 3 150000 0 := by decide +k
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_37_41 : valid ⟨11,19,37,41⟩ 3 150000 0 := by decide +kernel
+theorem checked_11_19_37_41 : valid ⟨11,19,37,41⟩ 3 37500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1603,31 +1603,31 @@ theorem checked_11_19_41_43_47 : valid ⟨11,19,41,43⟩ 4 3000 2 := by decide +
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_41_47_53 : valid ⟨11,19,41,47⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_19_41_47_53 : valid ⟨11,19,41,47⟩ 4 5000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_41_53_59 : valid ⟨11,19,41,53⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_19_41_53_59 : valid ⟨11,19,41,53⟩ 4 10000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_41_59_61 : valid ⟨11,19,41,59⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_19_41_59_61 : valid ⟨11,19,41,59⟩ 4 5000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_41_61_67 : valid ⟨11,19,41,61⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_19_41_61_67 : valid ⟨11,19,41,61⟩ 4 5000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_41_67_71 : valid ⟨11,19,41,67⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_19_41_67_71 : valid ⟨11,19,41,67⟩ 4 5000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_41_71_73 : valid ⟨11,19,41,71⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_19_41_71_73 : valid ⟨11,19,41,71⟩ 4 5000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_41_73_79 : valid ⟨11,19,41,73⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_19_41_73_79 : valid ⟨11,19,41,73⟩ 4 5000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1639,7 +1639,7 @@ theorem checked_11_19_43_47 : valid ⟨11,19,43,47⟩ 3 20000 2 := by decide +ke
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_47_53_59 : valid ⟨11,19,47,53⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_19_47_53_59 : valid ⟨11,19,47,53⟩ 4 5000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1647,31 +1647,31 @@ theorem checked_11_19_47_59_61 : valid ⟨11,19,47,59⟩ 4 3000 2 := by decide +
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_47_61_67 : valid ⟨11,19,47,61⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_19_47_61_67 : valid ⟨11,19,47,61⟩ 4 5000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_47_67 : valid ⟨11,19,47,67⟩ 3 1000000 2 := by decide +kernel
+theorem checked_11_19_47_67 : valid ⟨11,19,47,67⟩ 3 250000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_53_59_61 : valid ⟨11,19,53,59⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_19_53_59_61 : valid ⟨11,19,53,59⟩ 4 5000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_53_61_67 : valid ⟨11,19,53,61⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_19_53_61_67 : valid ⟨11,19,53,61⟩ 4 5000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_53_67_71 : valid ⟨11,19,53,67⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_19_53_67_71 : valid ⟨11,19,53,67⟩ 4 5000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_53_71_73 : valid ⟨11,19,53,71⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_19_53_71_73 : valid ⟨11,19,53,71⟩ 4 5000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_53_73_79 : valid ⟨11,19,53,73⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_19_53_73_79 : valid ⟨11,19,53,73⟩ 4 5000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1683,19 +1683,19 @@ theorem checked_11_19_59_61_67 : valid ⟨11,19,59,61⟩ 4 3000 2 := by decide +
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_59_67 : valid ⟨11,19,59,67⟩ 3 150000 2 := by decide +kernel
+theorem checked_11_19_59_67 : valid ⟨11,19,59,67⟩ 3 75000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_61_67 : valid ⟨11,19,61,67⟩ 3 1000000 2 := by decide +kernel
+theorem checked_11_19_61_67 : valid ⟨11,19,61,67⟩ 3 500000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_67_71 : valid ⟨11,19,67,71⟩ 3 150000 2 := by decide +kernel
+theorem checked_11_19_67_71 : valid ⟨11,19,67,71⟩ 3 37500 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_71_73 : valid ⟨11,19,71,73⟩ 3 150000 2 := by decide +kernel
+theorem checked_11_19_71_73 : valid ⟨11,19,71,73⟩ 3 37500 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1703,7 +1703,7 @@ theorem checked_11_19_73_79 : valid ⟨11,19,73,79⟩ 3 20000 2 := by decide +ke
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_79_83_89 : valid ⟨11,19,79,83⟩ 4 20000 2 := by decide +kernel
+theorem checked_11_19_79_83_89 : valid ⟨11,19,79,83⟩ 4 5000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1715,27 +1715,27 @@ theorem checked_11_19_83_89 : valid ⟨11,19,83,89⟩ 3 20000 2 := by decide +ke
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_89_97 : valid ⟨11,19,89,97⟩ 3 20000 2 := by decide +kernel
+theorem checked_11_19_89_97 : valid ⟨11,19,89,97⟩ 3 10000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_97_101 : valid ⟨11,19,97,101⟩ 3 20000 2 := by decide +kernel
+theorem checked_11_19_97_101 : valid ⟨11,19,97,101⟩ 3 10000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_101_103 : valid ⟨11,19,101,103⟩ 3 20000 2 := by decide +kernel
+theorem checked_11_19_101_103 : valid ⟨11,19,101,103⟩ 3 10000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_103_107 : valid ⟨11,19,103,107⟩ 3 20000 2 := by decide +kernel
+theorem checked_11_19_103_107 : valid ⟨11,19,103,107⟩ 3 10000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_107_109 : valid ⟨11,19,107,109⟩ 3 20000 2 := by decide +kernel
+theorem checked_11_19_107_109 : valid ⟨11,19,107,109⟩ 3 5000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_19_109_113 : valid ⟨11,19,109,113⟩ 3 20000 2 := by decide +kernel
+theorem checked_11_19_109_113 : valid ⟨11,19,109,113⟩ 3 5000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1743,7 +1743,7 @@ theorem checked_11_19_113 : valid ⟨11,19,113,127⟩ 2 150000 2 := by decide +k
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_23_29_31 : valid ⟨11,23,29,31⟩ 3 150000 0 := by decide +kernel
+theorem checked_11_23_29_31 : valid ⟨11,23,29,31⟩ 3 75000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1755,11 +1755,11 @@ theorem checked_11_23_37_41 : valid ⟨11,23,37,41⟩ 3 20000 0 := by decide +ke
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_23_41_43 : valid ⟨11,23,41,43⟩ 3 20000 0 := by decide +kernel
+theorem checked_11_23_41_43 : valid ⟨11,23,41,43⟩ 3 5000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_23_43_47 : valid ⟨11,23,43,47⟩ 3 3000 2 := by decide +kernel
+theorem checked_11_23_43_47 : valid ⟨11,23,43,47⟩ 3 1500 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1767,7 +1767,7 @@ theorem checked_11_23_47_53 : valid ⟨11,23,47,53⟩ 3 3000 0 := by decide +ker
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_23_53 : valid ⟨11,23,53,59⟩ 2 150000 0 := by decide +kernel
+theorem checked_11_23_53 : valid ⟨11,23,53,59⟩ 2 75000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1775,15 +1775,15 @@ theorem checked_11_29_31_37 : valid ⟨11,29,31,37⟩ 3 3000 0 := by decide +ker
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_29_37_41 : valid ⟨11,29,37,41⟩ 3 20000 0 := by decide +kernel
+theorem checked_11_29_37_41 : valid ⟨11,29,37,41⟩ 3 10000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_29_41_43 : valid ⟨11,29,41,43⟩ 3 20000 0 := by decide +kernel
+theorem checked_11_29_41_43 : valid ⟨11,29,41,43⟩ 3 5000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_29_43_47 : valid ⟨11,29,43,47⟩ 3 3000 2 := by decide +kernel
+theorem checked_11_29_43_47 : valid ⟨11,29,43,47⟩ 3 1500 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1795,11 +1795,11 @@ theorem checked_11_29_53 : valid ⟨11,29,53,59⟩ 2 20000 0 := by decide +kerne
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_31_37 : valid ⟨11,31,37,41⟩ 2 1000000 0 := by decide +kernel
+theorem checked_11_31_37 : valid ⟨11,31,37,41⟩ 2 250000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_37_41_43 : valid ⟨11,37,41,43⟩ 3 20000 0 := by decide +kernel
+theorem checked_11_37_41_43 : valid ⟨11,37,41,43⟩ 3 10000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1819,7 +1819,7 @@ theorem checked_11_37_59 : valid ⟨11,37,59,61⟩ 2 150000 0 := by decide +kern
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_41_43_47 : valid ⟨11,41,43,47⟩ 3 3000 2 := by decide +kernel
+theorem checked_11_41_43_47 : valid ⟨11,41,43,47⟩ 3 1500 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1827,7 +1827,7 @@ theorem checked_11_41_47_53 : valid ⟨11,41,47,53⟩ 3 3000 0 := by decide +ker
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_41_53 : valid ⟨11,41,53,59⟩ 2 150000 0 := by decide +kernel
+theorem checked_11_41_53 : valid ⟨11,41,53,59⟩ 2 37500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1835,11 +1835,11 @@ theorem checked_11_43_47 : valid ⟨11,43,47,53⟩ 2 3000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_47_53 : valid ⟨11,47,53,59⟩ 2 20000 0 := by decide +kernel
+theorem checked_11_47_53 : valid ⟨11,47,53,59⟩ 2 10000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_53_59 : valid ⟨11,53,59,61⟩ 2 20000 0 := by decide +kernel
+theorem checked_11_53_59 : valid ⟨11,53,59,61⟩ 2 10000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1855,15 +1855,15 @@ theorem checked_11_67_71 : valid ⟨11,67,71,73⟩ 2 3000 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_11_71 : valid ⟨11,71,73,79⟩ 1 150000 2 := by decide +kernel
+theorem checked_11_71 : valid ⟨11,71,73,79⟩ 1 37500 2 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_13_17_19_23_29 : valid ⟨13,17,19,23⟩ 4 3000 0 := by decide +kernel
+theorem checked_13_17_19_23_29 : valid ⟨13,17,19,23⟩ 4 1500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_13_17_19_29 : valid ⟨13,17,19,29⟩ 3 1000000 0 := by decide +kernel
+theorem checked_13_17_19_29 : valid ⟨13,17,19,29⟩ 3 250000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1875,11 +1875,11 @@ theorem checked_13_17_29_31 : valid ⟨13,17,29,31⟩ 3 3000 0 := by decide +ker
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_13_17_31 : valid ⟨13,17,31,37⟩ 2 1000000 0 := by decide +kernel
+theorem checked_13_17_31 : valid ⟨13,17,31,37⟩ 2 500000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_13_19_23_29 : valid ⟨13,19,23,29⟩ 3 20000 0 := by decide +kernel
+theorem checked_13_19_23_29 : valid ⟨13,19,23,29⟩ 3 5000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1887,19 +1887,19 @@ theorem checked_13_19_29_31 : valid ⟨13,19,29,31⟩ 3 3000 0 := by decide +ker
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_13_19_31_37 : valid ⟨13,19,31,37⟩ 3 3000 0 := by decide +kernel
+theorem checked_13_19_31_37 : valid ⟨13,19,31,37⟩ 3 1500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_13_19_37_41 : valid ⟨13,19,37,41⟩ 3 3000 0 := by decide +kernel
+theorem checked_13_19_37_41 : valid ⟨13,19,37,41⟩ 3 1500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_13_19_41 : valid ⟨13,19,41,43⟩ 2 150000 0 := by decide +kernel
+theorem checked_13_19_41 : valid ⟨13,19,41,43⟩ 2 37500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_13_23_29 : valid ⟨13,23,29,31⟩ 2 150000 0 := by decide +kernel
+theorem checked_13_23_29 : valid ⟨13,23,29,31⟩ 2 37500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1907,7 +1907,7 @@ theorem checked_13_29_31 : valid ⟨13,29,31,37⟩ 2 3000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_13_31_37 : valid ⟨13,31,37,41⟩ 2 3000 0 := by decide +kernel
+theorem checked_13_31_37 : valid ⟨13,31,37,41⟩ 2 750 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1915,19 +1915,19 @@ theorem checked_13_37 : valid ⟨13,37,41,43⟩ 1 150000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_19_23_29_31 : valid ⟨17,19,23,29⟩ 4 20000 0 := by decide +kernel
+theorem checked_17_19_23_29_31 : valid ⟨17,19,23,29⟩ 4 5000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_19_23_31_37 : valid ⟨17,19,23,31⟩ 4 3000 0 := by decide +kernel
+theorem checked_17_19_23_31_37 : valid ⟨17,19,23,31⟩ 4 1500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_19_23_37_41 : valid ⟨17,19,23,37⟩ 4 3000 0 := by decide +kernel
+theorem checked_17_19_23_37_41 : valid ⟨17,19,23,37⟩ 4 1500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_19_23_41_43 : valid ⟨17,19,23,41⟩ 4 20000 0 := by decide +kernel
+theorem checked_17_19_23_41_43 : valid ⟨17,19,23,41⟩ 4 5000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1939,7 +1939,7 @@ theorem checked_17_19_23_47_53 : valid ⟨17,19,23,47⟩ 4 3000 0 := by decide +
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_19_23_53_59 : valid ⟨17,19,23,53⟩ 4 20000 0 := by decide +kernel
+theorem checked_17_19_23_53_59 : valid ⟨17,19,23,53⟩ 4 5000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1951,15 +1951,15 @@ theorem checked_17_19_23_61_67 : valid ⟨17,19,23,61⟩ 4 3000 0 := by decide +
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_19_23_67 : valid ⟨17,19,23,67⟩ 3 1000000 0 := by decide +kernel
+theorem checked_17_19_23_67 : valid ⟨17,19,23,67⟩ 3 250000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_19_29_31_37 : valid ⟨17,19,29,31⟩ 4 3000 0 := by decide +kernel
+theorem checked_17_19_29_31_37 : valid ⟨17,19,29,31⟩ 4 1500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_19_29_37_41 : valid ⟨17,19,29,37⟩ 4 3000 0 := by decide +kernel
+theorem checked_17_19_29_37_41 : valid ⟨17,19,29,37⟩ 4 1500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1979,7 +1979,7 @@ theorem checked_17_19_29_53_59 : valid ⟨17,19,29,53⟩ 4 3000 0 := by decide +
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_19_29_59 : valid ⟨17,19,29,59⟩ 3 1000000 0 := by decide +kernel
+theorem checked_17_19_29_59 : valid ⟨17,19,29,59⟩ 3 500000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1987,7 +1987,7 @@ theorem checked_17_19_31_37 : valid ⟨17,19,31,37⟩ 3 20000 0 := by decide +ke
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_19_37_41 : valid ⟨17,19,37,41⟩ 3 20000 0 := by decide +kernel
+theorem checked_17_19_37_41 : valid ⟨17,19,37,41⟩ 3 10000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -1999,7 +1999,7 @@ theorem checked_17_19_41_47_53 : valid ⟨17,19,41,47⟩ 4 3000 0 := by decide +
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_19_41_53_59 : valid ⟨17,19,41,53⟩ 4 20000 0 := by decide +kernel
+theorem checked_17_19_41_53_59 : valid ⟨17,19,41,53⟩ 4 5000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -2011,7 +2011,7 @@ theorem checked_17_19_41_61_67 : valid ⟨17,19,41,61⟩ 4 3000 0 := by decide +
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_19_41_67 : valid ⟨17,19,41,67⟩ 3 150000 0 := by decide +kernel
+theorem checked_17_19_41_67 : valid ⟨17,19,41,67⟩ 3 75000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -2023,7 +2023,7 @@ theorem checked_17_19_43_53_59 : valid ⟨17,19,43,53⟩ 4 3000 0 := by decide +
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_19_43_59 : valid ⟨17,19,43,59⟩ 3 150000 0 := by decide +kernel
+theorem checked_17_19_43_59 : valid ⟨17,19,43,59⟩ 3 37500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -2031,7 +2031,7 @@ theorem checked_17_19_47_53_59 : valid ⟨17,19,47,53⟩ 4 3000 0 := by decide +
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_19_47_59 : valid ⟨17,19,47,59⟩ 3 150000 0 := by decide +kernel
+theorem checked_17_19_47_59 : valid ⟨17,19,47,59⟩ 3 75000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -2063,27 +2063,27 @@ theorem checked_17_19_71_73 : valid ⟨17,19,71,73⟩ 3 20000 0 := by decide +ke
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_19_73_79 : valid ⟨17,19,73,79⟩ 3 20000 0 := by decide +kernel
+theorem checked_17_19_73_79 : valid ⟨17,19,73,79⟩ 3 10000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_19_79_83 : valid ⟨17,19,79,83⟩ 3 150000 0 := by decide +kernel
+theorem checked_17_19_79_83 : valid ⟨17,19,79,83⟩ 3 37500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_19_83_89 : valid ⟨17,19,83,89⟩ 3 20000 0 := by decide +kernel
+theorem checked_17_19_83_89 : valid ⟨17,19,83,89⟩ 3 10000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_19_89_97 : valid ⟨17,19,89,97⟩ 3 20000 0 := by decide +kernel
+theorem checked_17_19_89_97 : valid ⟨17,19,89,97⟩ 3 5000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_19_97_101 : valid ⟨17,19,97,101⟩ 3 20000 0 := by decide +kernel
+theorem checked_17_19_97_101 : valid ⟨17,19,97,101⟩ 3 5000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_19_101 : valid ⟨17,19,101,103⟩ 2 1000000 0 := by decide +kernel
+theorem checked_17_19_101 : valid ⟨17,19,101,103⟩ 2 250000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -2091,11 +2091,11 @@ theorem checked_17_23_29_31 : valid ⟨17,23,29,31⟩ 3 20000 0 := by decide +ke
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_23_31_37 : valid ⟨17,23,31,37⟩ 3 3000 0 := by decide +kernel
+theorem checked_17_23_31_37 : valid ⟨17,23,31,37⟩ 3 1500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_23_37_41 : valid ⟨17,23,37,41⟩ 3 20000 0 := by decide +kernel
+theorem checked_17_23_37_41 : valid ⟨17,23,37,41⟩ 3 5000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -2107,15 +2107,15 @@ theorem checked_17_23_43_47 : valid ⟨17,23,43,47⟩ 3 3000 0 := by decide +ker
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_23_47 : valid ⟨17,23,47,53⟩ 2 1000000 0 := by decide +kernel
+theorem checked_17_23_47 : valid ⟨17,23,47,53⟩ 2 500000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_29_31_37 : valid ⟨17,29,31,37⟩ 3 3000 0 := by decide +kernel
+theorem checked_17_29_31_37 : valid ⟨17,29,31,37⟩ 3 1500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_29_37_41 : valid ⟨17,29,37,41⟩ 3 20000 0 := by decide +kernel
+theorem checked_17_29_37_41 : valid ⟨17,29,37,41⟩ 3 5000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -2131,11 +2131,11 @@ theorem checked_17_29_47 : valid ⟨17,29,47,53⟩ 2 20000 0 := by decide +kerne
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_31_37 : valid ⟨17,31,37,41⟩ 2 20000 0 := by decide +kernel
+theorem checked_17_31_37 : valid ⟨17,31,37,41⟩ 2 10000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_37_41_43 : valid ⟨17,37,41,43⟩ 3 20000 0 := by decide +kernel
+theorem checked_17_37_41_43 : valid ⟨17,37,41,43⟩ 3 5000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -2147,27 +2147,27 @@ theorem checked_17_37_47_53 : valid ⟨17,37,47,53⟩ 3 3000 0 := by decide +ker
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_37_53 : valid ⟨17,37,53,59⟩ 2 150000 0 := by decide +kernel
+theorem checked_17_37_53 : valid ⟨17,37,53,59⟩ 2 37500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_41_43_47 : valid ⟨17,41,43,47⟩ 3 3000 0 := by decide +kernel
+theorem checked_17_41_43_47 : valid ⟨17,41,43,47⟩ 3 1500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_41_47 : valid ⟨17,41,47,53⟩ 2 150000 0 := by decide +kernel
+theorem checked_17_41_47 : valid ⟨17,41,47,53⟩ 2 75000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_43_47 : valid ⟨17,43,47,53⟩ 2 20000 0 := by decide +kernel
+theorem checked_17_43_47 : valid ⟨17,43,47,53⟩ 2 10000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_47_53 : valid ⟨17,47,53,59⟩ 2 20000 0 := by decide +kernel
+theorem checked_17_47_53 : valid ⟨17,47,53,59⟩ 2 5000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_53_59 : valid ⟨17,53,59,61⟩ 2 20000 0 := by decide +kernel
+theorem checked_17_53_59 : valid ⟨17,53,59,61⟩ 2 5000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -2175,19 +2175,19 @@ theorem checked_17_59_61 : valid ⟨17,59,61,67⟩ 2 3000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_17_61 : valid ⟨17,61,67,71⟩ 1 1000000 0 := by decide +kernel
+theorem checked_17_61 : valid ⟨17,61,67,71⟩ 1 250000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_19_23_29_31_37 : valid ⟨19,23,29,31⟩ 4 3000 0 := by decide +kernel
+theorem checked_19_23_29_31_37 : valid ⟨19,23,29,31⟩ 4 1500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_19_23_29_37_41 : valid ⟨19,23,29,37⟩ 4 3000 0 := by decide +kernel
+theorem checked_19_23_29_37_41 : valid ⟨19,23,29,37⟩ 4 1500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_19_23_29_41 : valid ⟨19,23,29,41⟩ 3 150000 0 := by decide +kernel
+theorem checked_19_23_29_41 : valid ⟨19,23,29,41⟩ 3 75000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -2199,19 +2199,19 @@ theorem checked_19_23_37_41 : valid ⟨19,23,37,41⟩ 3 3000 0 := by decide +ker
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_19_23_41_43 : valid ⟨19,23,41,43⟩ 3 150000 0 := by decide +kernel
+theorem checked_19_23_41_43 : valid ⟨19,23,41,43⟩ 3 75000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_19_23_43_47 : valid ⟨19,23,43,47⟩ 3 20000 0 := by decide +kernel
+theorem checked_19_23_43_47 : valid ⟨19,23,43,47⟩ 3 10000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_19_23_47_53 : valid ⟨19,23,47,53⟩ 3 20000 0 := by decide +kernel
+theorem checked_19_23_47_53 : valid ⟨19,23,47,53⟩ 3 5000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_19_23_53_59 : valid ⟨19,23,53,59⟩ 3 20000 0 := by decide +kernel
+theorem checked_19_23_53_59 : valid ⟨19,23,53,59⟩ 3 5000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -2227,7 +2227,7 @@ theorem checked_19_23_67_71 : valid ⟨19,23,67,71⟩ 3 3000 0 := by decide +ker
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_19_23_71 : valid ⟨19,23,71,73⟩ 2 150000 0 := by decide +kernel
+theorem checked_19_23_71 : valid ⟨19,23,71,73⟩ 2 75000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -2243,15 +2243,15 @@ theorem checked_19_29_41_43 : valid ⟨19,29,41,43⟩ 3 20000 0 := by decide +ke
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_19_29_43_47 : valid ⟨19,29,43,47⟩ 3 20000 0 := by decide +kernel
+theorem checked_19_29_43_47 : valid ⟨19,29,43,47⟩ 3 5000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_19_29_47_53 : valid ⟨19,29,47,53⟩ 3 20000 0 := by decide +kernel
+theorem checked_19_29_47_53 : valid ⟨19,29,47,53⟩ 3 5000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_19_29_53_59 : valid ⟨19,29,53,59⟩ 3 20000 0 := by decide +kernel
+theorem checked_19_29_53_59 : valid ⟨19,29,53,59⟩ 3 5000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -2263,11 +2263,11 @@ theorem checked_19_29_61_67 : valid ⟨19,29,61,67⟩ 3 3000 0 := by decide +ker
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_19_29_67 : valid ⟨19,29,67,71⟩ 2 150000 0 := by decide +kernel
+theorem checked_19_29_67 : valid ⟨19,29,67,71⟩ 2 37500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_19_31_37_41 : valid ⟨19,31,37,41⟩ 3 3000 0 := by decide +kernel
+theorem checked_19_31_37_41 : valid ⟨19,31,37,41⟩ 3 750 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -2283,23 +2283,23 @@ theorem checked_19_37_41_43 : valid ⟨19,37,41,43⟩ 3 3000 0 := by decide +ker
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_19_37_43_47 : valid ⟨19,37,43,47⟩ 3 3000 0 := by decide +kernel
+theorem checked_19_37_43_47 : valid ⟨19,37,43,47⟩ 3 1500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_19_37_47 : valid ⟨19,37,47,53⟩ 2 20000 0 := by decide +kernel
+theorem checked_19_37_47 : valid ⟨19,37,47,53⟩ 2 10000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_19_41_43_47 : valid ⟨19,41,43,47⟩ 3 20000 0 := by decide +kernel
+theorem checked_19_41_43_47 : valid ⟨19,41,43,47⟩ 3 10000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_19_41_47_53 : valid ⟨19,41,47,53⟩ 3 20000 0 := by decide +kernel
+theorem checked_19_41_47_53 : valid ⟨19,41,47,53⟩ 3 5000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_19_41_53_59 : valid ⟨19,41,53,59⟩ 3 20000 0 := by decide +kernel
+theorem checked_19_41_53_59 : valid ⟨19,41,53,59⟩ 3 5000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -2327,7 +2327,7 @@ theorem checked_19_43_59_61 : valid ⟨19,43,59,61⟩ 3 3000 0 := by decide +ker
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_19_43_61 : valid ⟨19,43,61,67⟩ 2 150000 0 := by decide +kernel
+theorem checked_19_43_61 : valid ⟨19,43,61,67⟩ 2 75000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -2351,11 +2351,11 @@ theorem checked_19_53_61_67 : valid ⟨19,53,61,67⟩ 3 3000 0 := by decide +ker
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_19_53_67 : valid ⟨19,53,67,71⟩ 2 1000000 0 := by decide +kernel
+theorem checked_19_53_67 : valid ⟨19,53,67,71⟩ 2 250000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_19_59_61 : valid ⟨19,59,61,67⟩ 2 150000 0 := by decide +kernel
+theorem checked_19_59_61 : valid ⟨19,59,61,67⟩ 2 37500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -2363,11 +2363,11 @@ theorem checked_19_61_67 : valid ⟨19,61,67,71⟩ 2 20000 0 := by decide +kerne
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_19_67_71 : valid ⟨19,67,71,73⟩ 2 20000 0 := by decide +kernel
+theorem checked_19_67_71 : valid ⟨19,67,71,73⟩ 2 10000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_19_71_73 : valid ⟨19,71,73,79⟩ 2 20000 0 := by decide +kernel
+theorem checked_19_71_73 : valid ⟨19,71,73,79⟩ 2 10000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -2375,15 +2375,15 @@ theorem checked_19_73_79 : valid ⟨19,73,79,83⟩ 2 3000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_19_79_83 : valid ⟨19,79,83,89⟩ 2 20000 0 := by decide +kernel
+theorem checked_19_79_83 : valid ⟨19,79,83,89⟩ 2 10000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_19_83 : valid ⟨19,83,89,97⟩ 1 1000000 0 := by decide +kernel
+theorem checked_19_83 : valid ⟨19,83,89,97⟩ 1 250000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_23_29_31_37 : valid ⟨23,29,31,37⟩ 3 3000 0 := by decide +kernel
+theorem checked_23_29_31_37 : valid ⟨23,29,31,37⟩ 3 750 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -2391,7 +2391,7 @@ theorem checked_23_29_37_41 : valid ⟨23,29,37,41⟩ 3 3000 0 := by decide +ker
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_23_29_41 : valid ⟨23,29,41,43⟩ 2 20000 0 := by decide +kernel
+theorem checked_23_29_41 : valid ⟨23,29,41,43⟩ 2 10000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -2399,7 +2399,7 @@ theorem checked_23_31_37 : valid ⟨23,31,37,41⟩ 2 3000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_23_37_41_43 : valid ⟨23,37,41,43⟩ 3 3000 0 := by decide +kernel
+theorem checked_23_37_41_43 : valid ⟨23,37,41,43⟩ 3 1500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -2407,7 +2407,7 @@ theorem checked_23_37_43 : valid ⟨23,37,43,47⟩ 2 20000 0 := by decide +kerne
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_23_41_43 : valid ⟨23,41,43,47⟩ 2 20000 0 := by decide +kernel
+theorem checked_23_41_43 : valid ⟨23,41,43,47⟩ 2 10000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -2415,11 +2415,11 @@ theorem checked_23_43_47 : valid ⟨23,43,47,53⟩ 2 3000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_23_47_53 : valid ⟨23,47,53,59⟩ 2 3000 0 := by decide +kernel
+theorem checked_23_47_53 : valid ⟨23,47,53,59⟩ 2 1500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_23_53 : valid ⟨23,53,59,61⟩ 1 20000 0 := by decide +kernel
+theorem checked_23_53 : valid ⟨23,53,59,61⟩ 1 10000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -2427,11 +2427,11 @@ theorem checked_29_31_37 : valid ⟨29,31,37,41⟩ 2 3000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_29_37_41 : valid ⟨29,37,41,43⟩ 2 150000 0 := by decide +kernel
+theorem checked_29_37_41 : valid ⟨29,37,41,43⟩ 2 75000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_29_41_43 : valid ⟨29,41,43,47⟩ 2 20000 0 := by decide +kernel
+theorem checked_29_41_43 : valid ⟨29,41,43,47⟩ 2 5000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -2439,11 +2439,11 @@ theorem checked_29_43_47 : valid ⟨29,43,47,53⟩ 2 3000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_29_47_53 : valid ⟨29,47,53,59⟩ 2 3000 0 := by decide +kernel
+theorem checked_29_47_53 : valid ⟨29,47,53,59⟩ 2 1500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_29_53 : valid ⟨29,53,59,61⟩ 1 20000 0 := by decide +kernel
+theorem checked_29_53 : valid ⟨29,53,59,61⟩ 1 5000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -2463,27 +2463,27 @@ theorem checked_37_43_47 : valid ⟨37,43,47,53⟩ 2 3000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_37_47_53 : valid ⟨37,47,53,59⟩ 2 3000 0 := by decide +kernel
+theorem checked_37_47_53 : valid ⟨37,47,53,59⟩ 2 1500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_37_53_59 : valid ⟨37,53,59,61⟩ 2 3000 0 := by decide +kernel
+theorem checked_37_53_59 : valid ⟨37,53,59,61⟩ 2 1500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_37_59 : valid ⟨37,59,61,67⟩ 1 20000 0 := by decide +kernel
+theorem checked_37_59 : valid ⟨37,59,61,67⟩ 1 10000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_41_43_47 : valid ⟨41,43,47,53⟩ 2 3000 0 := by decide +kernel
+theorem checked_41_43_47 : valid ⟨41,43,47,53⟩ 2 1500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_41_47_53 : valid ⟨41,47,53,59⟩ 2 3000 0 := by decide +kernel
+theorem checked_41_47_53 : valid ⟨41,47,53,59⟩ 2 1500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_41_53 : valid ⟨41,53,59,61⟩ 1 20000 0 := by decide +kernel
+theorem checked_41_53 : valid ⟨41,53,59,61⟩ 1 10000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -2491,7 +2491,7 @@ theorem checked_43_47 : valid ⟨43,47,53,59⟩ 1 20000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_47_53 : valid ⟨47,53,59,61⟩ 1 20000 0 := by decide +kernel
+theorem checked_47_53 : valid ⟨47,53,59,61⟩ 1 5000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
@@ -2499,7 +2499,7 @@ theorem checked_53_59 : valid ⟨53,59,61,67⟩ 1 3000 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
-theorem checked_59_61 : valid ⟨59,61,67,71⟩ 1 3000 0 := by decide +kernel
+theorem checked_59_61 : valid ⟨59,61,67,71⟩ 1 1500 0 := by decide +kernel
 
 set_option maxRecDepth 24000 in
 set_option maxHeartbeats 6000000 in
